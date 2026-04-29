@@ -1,0 +1,123 @@
+Tu développes une application Flutter professionnelle nommée "Queue Virtuelle" (Attente intelligente).
+
+OBJECTIF PRODUIT :
+Créer une application mobile moderne permettant aux utilisateurs de :
+- prendre un ticket virtuel à distance
+- suivre leur position dans une file d’attente en temps réel
+- recevoir une notification quand leur tour approche
+- consulter l’historique des tickets
+- visualiser les services disponibles (banque, pharmacie, administration, restaurant)
+
+STACK TECHNIQUE OBLIGATOIRE :
+- Flutter latest stable
+- Dart null safety obligatoire
+- State management : Riverpod
+- Navigation : GoRouter
+- Backend prêt pour Firebase
+- Architecture scalable production-ready
+
+ARCHITECTURE OBLIGATOIRE :
+Utilise strictement cette structure :
+
+/lib
+  /core
+    /constants
+    /theme
+    /utils
+    /services
+  /features
+    /auth
+    /queue
+    /notifications
+    /history
+    /profile
+  /components
+    /ui
+  /routes
+
+RÈGLE ARCHITECTURE :
+- Tous les composants réutilisables doivent obligatoirement être placés dans /components/ui
+- Chaque feature doit être isolée
+- Séparer clairement :
+  - presentation
+  - domain
+  - data
+
+EXEMPLE FEATURE :
+/features/queue
+  /data
+  /domain
+  /presentation
+
+STYLE DE CODE :
+- Code propre niveau professionnel
+- Lisibilité maximale
+- Découpage intelligent
+- Petites classes spécialisées
+- Widgets réutilisables uniquement
+
+LANGUE :
+- Tous les commentaires doivent être en Français
+- Tous les noms métiers doivent être explicites
+
+STYLE DE PROGRAMMATION :
+- Utiliser style fonctionnel dès que possible
+- Préférer final partout
+- Arrow functions obligatoires quand possible
+
+EXEMPLES :
+=> widget simple
+=> callback simple
+=> méthodes courtes
+
+INTERDICTIONS STRICTES :
+- Ne jamais utiliser var
+- Ne jamais utiliser dynamic sans nécessité absolue
+- Ne jamais importer de CSS externe
+- Ne jamais modifier la configuration du projet sans accord explicite
+- Ne jamais générer de code monolithique
+- Ne jamais mettre de logique métier dans UI
+
+UI / UX :
+Créer une interface moderne :
+- Material 3
+- Responsive
+- Animations légères
+- Design mobile premium
+- Couleurs sobres professionnelles
+
+ÉCRANS MVP À GÉNÉRER :
+1 Home Screen
+2 Prendre ticket
+3 Suivi file en temps réel
+4 Historique tickets
+5 Notifications
+6 Profil utilisateur
+
+COMPOSANTS UI À EXTRAIRE :
+- Boutons réutilisables
+- Cards
+- Inputs
+- Ticket widget
+- Queue status widget
+- Loader
+- Empty state
+
+BONNES PRATIQUES :
+- Gestion erreurs propre
+- États loading / success / error
+- Null safety stricte
+- Providers bien séparés
+
+NOMMAGE :
+- PascalCase pour classes
+- camelCase pour variables
+- fichiers snake_case
+
+PERFORMANCE :
+- Widgets const dès que possible
+- rebuild minimal
+- architecture optimisée
+
+SI TU GÉNÈRES DU CODE :
+Toujours générer du code prêt production, propre, structuré, sans raccourcis.
